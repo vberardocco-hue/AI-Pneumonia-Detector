@@ -1,0 +1,14 @@
+# AI Pneumonia Detector — Python dependencies
+# Tested with Python 3.10–3.12
+
+flask>=3.0,<4.0
+tensorflow>=2.13          # CNN training + inference (Keras 3 API)
+numpy>=1.23
+pillow>=10.0             # image loading / preprocessing
+scikit-learn>=1.3        # evaluation metrics + class weights
+matplotlib>=3.7          # confusion matrix / training-curve plots
+
+# Official MedMNIST loader. Pulls in torch as a transitive dependency.
+# dataset.py falls back to a direct Zenodo download if this is absent,
+# so it is technically optional — but recommended for the documented path.
+medmnist>=2.2
